@@ -19,7 +19,7 @@
       "e-risalah": { "url": "https://e-risalah-dprd-kabupaten-jembrana.ai.studio/", "openMode": "new_tab" },
       "simpeg": { "url": "https://simpeg-setwan-jembrana.ai.studio", "openMode": "new_tab" },
       "sppd": { "url": "https://S.id/E-PERAWAN-JEMBRANA", "openMode": "new_tab" },
-      "me-tamiu": { "url": "https://maturtamu.ai.studio/", "openMode": "new_tab" }
+      "me-tamiu": { "url": "https://maturtamu.vercel.app/", "openMode": "new_tab" }
     }
   }
 }

@@ -56,7 +56,7 @@ export const MODULE_CATALOG: ModuleConfig[] = [
     description:
       'Registrasi kunjungan kerja daerah, penerimaan tamu kedewanan, serta penjadwalan audiensi resmi masyarakat dan instansi.',
     sheetName: 'Buku_Tamu',
-    url: 'https://maturtamu.ai.studio/',
+    url: 'https://maturtamu.vercel.app/',
     openMode: 'new_tab',
     statusLabel: 'Siap Digunakan',
   },
@@ -73,7 +73,7 @@ export const DEFAULT_SETTINGS: PortalSettings = {
     'e-risalah': { url: 'https://e-risalah-dprd-kabupaten-jembrana.ai.studio/', openMode: 'new_tab' },
     simpeg: { url: 'https://simpeg-setwan-jembrana.ai.studio', openMode: 'new_tab' },
     sppd: { url: 'https://S.id/E-PERAWAN-JEMBRANA', openMode: 'new_tab' },
-    'me-tamiu': { url: 'https://maturtamu.ai.studio/', openMode: 'new_tab' },
+    'me-tamiu': { url: 'https://maturtamu.vercel.app/', openMode: 'new_tab' },
   },
 };
 

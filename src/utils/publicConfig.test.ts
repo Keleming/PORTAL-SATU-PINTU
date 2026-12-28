@@ -114,8 +114,18 @@ test('empty module URLs fall back to permanent default URLs', () => {
   );
   assert.equal(merged.settings.modules.simpeg.url, 'https://simpeg-setwan-jembrana.ai.studio');
   assert.equal(merged.settings.modules.sppd.url, 'https://S.id/E-PERAWAN-JEMBRANA');
-  assert.equal(merged.settings.modules['me-tamiu'].url, 'https://maturtamu.ai.studio/');
+  assert.equal(merged.settings.modules['me-tamiu'].url, 'https://maturtamu.vercel.app/');
   assert.equal(countActiveModuleLinks(merged.settings), 4);
+});
+
+test('old maturtamu.ai.studio URL migrates to vercel.app', () => {
+  const migrated = applyPublicSettingsOverride(DEFAULT_DATABASE_RECORD, {
+    modules: {
+      ...DEFAULT_SETTINGS.modules,
+      'me-tamiu': { url: 'https://maturtamu.ai.studio/', openMode: 'new_tab' },
+    },
+  });
+  assert.equal(migrated.settings.modules['me-tamiu'].url, 'https://maturtamu.vercel.app/');
 });
 
 test('old default PIN 123456 migrates to current default password', () => {

@@ -76,7 +76,11 @@ function mergeDatabaseRecord(raw: Partial<PortalDatabaseRecord> | null | undefin
           openMode: rawModules.sppd?.openMode === 'iframe' ? 'iframe' : 'new_tab',
         },
         'me-tamiu': {
-          url: rawModules['me-tamiu']?.url?.trim() || DEFAULT_SETTINGS.modules['me-tamiu'].url,
+          url:
+            rawModules['me-tamiu']?.url?.trim() &&
+            rawModules['me-tamiu'].url.trim() !== 'https://maturtamu.ai.studio/'
+              ? rawModules['me-tamiu'].url.trim()
+              : DEFAULT_SETTINGS.modules['me-tamiu'].url,
           openMode: rawModules['me-tamiu']?.openMode === 'iframe' ? 'iframe' : 'new_tab',
         },
       },
