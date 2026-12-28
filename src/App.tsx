@@ -15,6 +15,7 @@ import { ModuleUnconfiguredModal } from './components/ModuleUnconfiguredModal';
 import { ModulesGrid } from './components/ModulesGrid';
 import { PinGateModal } from './components/PinGateModal';
 import { SettingsModal } from './components/SettingsModal';
+import { useIdleShowcase } from './hooks/useIdleShowcase';
 import {
   DRIVE_DB_FILENAME,
   LOCAL_STORAGE_KEY,
@@ -429,6 +430,17 @@ export default function App() {
     return 'local';
   }, [sheetsConnected]);
 
+  const hasOpenOverlay = Boolean(
+    isPinModalOpen ||
+      isSettingsOpen ||
+      iframeModule ||
+      unconfiguredModule ||
+      pendingConfirm ||
+      searchQuery.trim()
+  );
+
+  const { spotlightModuleId } = useIdleShowcase({ paused: hasOpenOverlay });
+
   return (
     <div className="min-h-screen flex flex-col bg-[#F6F4EE] text-[#0F172A]">
       <Header
@@ -453,13 +465,13 @@ export default function App() {
         <div className="relative flex-1 overflow-x-clip">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-[#F6F4EE]"
+            className="pointer-events-none absolute inset-0 overflow-hidden bg-[#F6F4EE]"
           >
             <img
               src={PAGE_BACKDROP_IMAGE}
               alt=""
               referrerPolicy="no-referrer"
-              className="h-full w-full object-cover object-center opacity-90"
+              className="h-full w-full object-cover object-center opacity-90 animate-silk-drift"
             />
             <div className="absolute inset-0 bg-gradient-to-b from-[#F6F4EE]/35 via-transparent to-[#EFECE3]/65" />
           </div>
@@ -476,6 +488,7 @@ export default function App() {
               onResetSearch={() => setSearchQuery('')}
               moduleSettings={dbRecord.settings.modules}
               stats={dbRecord.kpiStats}
+              spotlightModuleId={spotlightModuleId}
               onLaunchModule={handleLaunchModule}
             />
           </div>

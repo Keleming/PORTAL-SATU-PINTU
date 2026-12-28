@@ -26,6 +26,62 @@
   }
 }
 
+/* Gerakan ambien halus agar portal terasa hidup tanpa mengganggu keterbacaan */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-1.4%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes ambientOrbDrift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translate3d(18px, 12px, 0) scale(1.12);
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.7;
+  }
+}
+
+@keyframes silkBackdropDrift {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.05) translate3d(0.6%, -0.5%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 42s ease-in-out infinite;
+}
+
+.animate-orb-emerald {
+  animation: ambientOrbDrift 22s ease-in-out infinite;
+}
+
+.animate-orb-gold {
+  animation: ambientOrbDrift 26s ease-in-out infinite reverse;
+}
+
+.animate-silk-drift {
+  animation: silkBackdropDrift 44s ease-in-out infinite;
+}
+
 /* Official Google Sign-In Material Button Styling */
 .gsi-material-button {
   -moz-user-select: none;

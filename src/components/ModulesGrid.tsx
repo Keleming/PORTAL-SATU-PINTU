@@ -16,6 +16,7 @@ interface ModulesGridProps {
   onResetSearch: () => void;
   moduleSettings: Record<ModuleId, { url: string; openMode: ModuleOpenMode }>;
   stats: KpiStats;
+  spotlightModuleId?: ModuleId | null;
   onLaunchModule: (module: ModuleConfig & { url: string; openMode: ModuleOpenMode }) => void;
 }
 
@@ -31,6 +32,7 @@ export const ModulesGrid: React.FC<ModulesGridProps> = ({
   onResetSearch,
   moduleSettings,
   stats,
+  spotlightModuleId = null,
   onLaunchModule,
 }) => {
   const normalizedQuery = searchQuery.trim().toLowerCase();
@@ -103,10 +105,17 @@ export const ModulesGrid: React.FC<ModulesGridProps> = ({
             const hasUrl = Boolean(mod.url);
             const recordCount = stats[mod.sheetName];
 
+            const isSpotlighted = spotlightModuleId === mod.id;
+
             return (
               <article
                 key={mod.id}
-                className="flex flex-col justify-between rounded-xl bg-white/92 backdrop-blur-sm border border-stone-200/90 p-6 shadow-[0_8px_30px_-18px_rgba(15,23,42,0.14)] transition-all duration-200 hover:bg-white hover:border-amber-500/60 hover:shadow-[0_14px_34px_-18px_rgba(20,83,45,0.2)]"
+                data-spotlight={isSpotlighted ? 'true' : 'false'}
+                className={`flex flex-col justify-between rounded-xl p-6 transition-all duration-[1400ms] ease-in-out border ${
+                  isSpotlighted
+                    ? 'bg-white border-amber-500/75 ring-2 ring-amber-400/30 -translate-y-0.5 shadow-[0_18px_40px_-16px_rgba(20,83,45,0.24)]'
+                    : 'bg-white/95 border-stone-200/90 shadow-[0_8px_30px_-18px_rgba(15,23,42,0.14)] hover:bg-white hover:border-amber-500/60 hover:shadow-[0_14px_34px_-18px_rgba(20,83,45,0.2)]'
+                }`}
               >
                 <div className="space-y-4">
                   {/* Baris Kicker Teks Tanpa Pill & Ikon */}

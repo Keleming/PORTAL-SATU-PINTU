@@ -33,7 +33,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
           alt="Gedung Sekretariat DPRD Kabupaten Jembrana"
           referrerPolicy="no-referrer"
           onError={() => setImageError(true)}
-          className="absolute inset-0 h-full w-full object-cover object-center opacity-40"
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-40 animate-ken-burns"
         />
       ) : (
         <div
@@ -51,11 +51,11 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 -left-16 h-72 w-72 rounded-full bg-emerald-600/18 blur-3xl"
+        className="pointer-events-none absolute -top-24 -left-16 h-72 w-72 rounded-full bg-emerald-600/18 blur-3xl animate-orb-emerald"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 right-10 h-64 w-64 rounded-full bg-amber-500/14 blur-3xl"
+        className="pointer-events-none absolute -bottom-24 right-10 h-64 w-64 rounded-full bg-amber-500/14 blur-3xl animate-orb-gold"
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-14">

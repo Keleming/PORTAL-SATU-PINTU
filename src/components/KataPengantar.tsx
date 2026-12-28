@@ -25,7 +25,7 @@ export const KataPengantar: React.FC<KataPengantarProps> = ({
     <section
       id="sambutan"
       aria-labelledby="kata-pengantar-heading"
-      className="rounded-xl bg-white/92 backdrop-blur-sm border border-stone-200/90 shadow-[0_10px_34px_-18px_rgba(15,23,42,0.14)] overflow-hidden"
+      className="rounded-xl bg-white/95 border border-stone-200/90 shadow-[0_10px_34px_-18px_rgba(15,23,42,0.14)] overflow-hidden"
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
         {/* Sisi Kiri: Bingkai Foto Resmi Sekretaris DPRD */}
