@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowDownRight, Globe2, Landmark, Search, ShieldCheck, X } from 'lucide-react';
+import { ArrowDownRight, Landmark, Search, ShieldCheck, X } from 'lucide-react';
 import { HERO_BANNER_IMAGE } from '../constants/defaults';
 
 interface HeroBannerProps {
@@ -109,19 +109,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
           {/* Panel Informasi Akses Publik Terbuka */}
           <div className="lg:col-span-4 flex flex-col lg:items-end justify-end">
             <div className="w-full lg:max-w-sm rounded-xl bg-[#0D2126]/85 border border-amber-400/25 p-4 sm:p-5 backdrop-blur-md shadow-[0_12px_36px_-16px_rgba(0,0,0,0.55)] space-y-3.5">
-              <div className="flex items-start justify-between gap-3">
-                <div className="space-y-0.5">
-                  <div className="text-xs font-medium text-amber-400">
-                    Portal Publik · Akses Terbuka
-                  </div>
-                  <div className="text-sm font-semibold text-white">
-                    Layanan Gratis Tanpa Login
-                  </div>
-                </div>
-                <Globe2 className="h-5 w-5 shrink-0 text-emerald-400" aria-hidden="true" />
-              </div>
-
-              <div className="space-y-2 text-xs text-slate-300 border-t border-slate-700/70 pt-3">
+              <div className="space-y-2 text-xs text-slate-300">
                 <div className="flex items-center justify-between gap-2">
                   <span>Katalog Layanan Utama</span>
                   <span className="font-mono font-semibold text-white tabular-nums">
