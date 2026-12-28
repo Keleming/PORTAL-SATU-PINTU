@@ -67,7 +67,7 @@ export const KataPengantar: React.FC<KataPengantarProps> = ({
           <div className="space-y-5 max-w-prose">
             <div className="space-y-1.5 pb-4 border-b border-slate-200">
               <p className="text-xs font-medium text-amber-700 tracking-wide">
-                Sambutan Resmi Pimpinan Kesekretariatan
+                Sambutan Resmi Sekretaris DPRD Kabupaten Jembrana
               </p>
               <h2
                 id="kata-pengantar-heading"

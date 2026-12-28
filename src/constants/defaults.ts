@@ -66,7 +66,7 @@ export const DEFAULT_SETTINGS: PortalSettings = {
   appsScriptUrl: '',
   spreadsheetId: '',
   secretaryName: 'Sekretaris DPRD Kabupaten Jembrana',
-  secretaryTitle: 'Sekretariat DPRD Kabupaten Jembrana',
+  secretaryTitle: 'I Putu Nova Noviana,SSTP.M.Si',
   secretaryPhotoUrl: DEFAULT_SEKWAN_PHOTO,
   securityPin: 'kArinA123',
   modules: {

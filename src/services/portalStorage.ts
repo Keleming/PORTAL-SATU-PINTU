@@ -43,7 +43,9 @@ function mergeDatabaseRecord(raw: Partial<PortalDatabaseRecord> | null | undefin
           ? rawSettings.secretaryName
           : DEFAULT_SETTINGS.secretaryName,
       secretaryTitle:
-        typeof rawSettings.secretaryTitle === 'string' && rawSettings.secretaryTitle.trim()
+        typeof rawSettings.secretaryTitle === 'string' &&
+        rawSettings.secretaryTitle.trim() &&
+        rawSettings.secretaryTitle.trim() !== 'Sekretariat DPRD Kabupaten Jembrana'
           ? rawSettings.secretaryTitle
           : DEFAULT_SETTINGS.secretaryTitle,
       secretaryPhotoUrl:

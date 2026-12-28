@@ -465,18 +465,18 @@ export default function App() {
           </div>
 
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-14 space-y-10 sm:space-y-12">
+            <KataPengantar
+              secretaryName={dbRecord.settings.secretaryName}
+              secretaryTitle={dbRecord.settings.secretaryTitle}
+              photoUrl={dbRecord.settings.secretaryPhotoUrl}
+            />
+
             <ModulesGrid
               searchQuery={searchQuery}
               onResetSearch={() => setSearchQuery('')}
               moduleSettings={dbRecord.settings.modules}
               stats={dbRecord.kpiStats}
               onLaunchModule={handleLaunchModule}
-            />
-
-            <KataPengantar
-              secretaryName={dbRecord.settings.secretaryName}
-              secretaryTitle={dbRecord.settings.secretaryTitle}
-              photoUrl={dbRecord.settings.secretaryPhotoUrl}
             />
           </div>
         </div>
@@ -513,11 +513,11 @@ export default function App() {
               <a href="#beranda" className="hover:text-white transition-colors">
                 Beranda
               </a>
-              <a href="#modul" className="hover:text-white transition-colors">
-                Layanan Utama
-              </a>
               <a href="#sambutan" className="hover:text-white transition-colors">
                 Kata Pengantar
+              </a>
+              <a href="#modul" className="hover:text-white transition-colors">
+                Layanan Utama
               </a>
               <span className="text-slate-500">
                 &copy; {new Date().getFullYear()} Sekretariat DPRD Kab. Jembrana
