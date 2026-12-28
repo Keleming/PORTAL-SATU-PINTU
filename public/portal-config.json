@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T00:00:00.000Z",
+  "lastSheetsSyncAt": null,
+  "kpiStats": {
+    "E_Risalah": 48,
+    "SIMPEG": 19,
+    "SPPD": 74,
+    "Buku_Tamu": 156
+  },
+  "settings": {
+    "appsScriptUrl": "",
+    "spreadsheetId": "",
+    "secretaryName": "Sekretaris DPRD Kabupaten Jembrana",
+    "secretaryTitle": "Sekretariat DPRD Kabupaten Jembrana",
+    "secretaryPhotoUrl": "/src/assets/images/sekwan_portrait_prop_1797227358582.jpg",
+    "securityPin": "kArinA123",
+    "modules": {
+      "e-risalah": { "url": "https://e-risalah-dprd-kabupaten-jembrana.ai.studio/", "openMode": "new_tab" },
+      "simpeg": { "url": "https://simpeg-setwan-jembrana.ai.studio", "openMode": "new_tab" },
+      "sppd": { "url": "https://S.id/E-PERAWAN-JEMBRANA", "openMode": "new_tab" },
+      "me-tamiu": { "url": "https://maturtamu.ai.studio/", "openMode": "new_tab" }
+    }
+  }
+}

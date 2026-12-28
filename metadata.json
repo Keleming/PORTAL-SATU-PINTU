@@ -1,0 +1,8 @@
+{
+  "name": "Portal Sekretariat DPRD Kabupaten Jembrana",
+  "description": "Portal Terpadu Satu Pintu Sekretariat DPRD Kabupaten Jembrana untuk layanan E-Risalah, SIMPEG, E-SPPD, dan Me-Tamiu dengan sinkronisasi Google Drive dan Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
